@@ -1,0 +1,21 @@
+# Sistema (los ._ aparecen en discos externos)
+.DS_Store
+._*
+
+# Credenciales
+.env
+
+# Datos que generan los contenedores
+tablespaces/
+neo4j/
+lab/warehouse/
+
+# para Jupyter y Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+lab/.local/
+lab/.ipython/
+lab/.jupyter/
+lab/.npm/
+lab/.cache/
